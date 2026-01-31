@@ -5,21 +5,9 @@ Meeting members: Daniel Beuker, Jackie Cline
 ***
 
 Topics discussed:
-1. Work done by the group
-2. Set-up of meeting minutes in GitHub wiki
-3. System features to be added.
-> 1. Create account
-> > 1. Email text field
-> > 2. Password text field
-> > 3. Register
-> 2. User account database
-> > 1. Log-in / log-out
->> 2. Access and view products
->> 3. Search and filter
->> 4. Retrieve product
->> 5. Add to cart
->> 6. View cart
->> 7. Purchase items in cart
+* Discussed and brainstormed specific system requirements for buyer accounts
+* Outlined very basic stimuli sequences for buyer and seller accounts
+* Contributed a few non-functional requirements to the SRS
 
 ***
 
