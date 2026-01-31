@@ -1,4 +1,5 @@
-Meeting date: 01/30 (Friday)
+Meeting date & time: 01/30 (Friday) 7:20PM - 7:50PM
+
 Meeting members: Daniel Beuker, Jackie Cline
 
 ***
@@ -12,6 +13,13 @@ Topics discussed:
 > > 2. Password text field
 > > 3. Register
 > 2. User account database
+> > 1. Log-in / log-out
+>> 2. Access and view products
+>> 3. Search and filter
+>> 4. Retrieve product
+>> 5. Add to cart
+>> 6. View cart
+>> 7. Purchase items in cart
 
 ***
 
